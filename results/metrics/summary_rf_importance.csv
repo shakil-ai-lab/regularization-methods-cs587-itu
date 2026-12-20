@@ -1,0 +1,4 @@
+condition,true_features_in_top5
+low,1.0
+moderate,0.92
+high,0.48
